@@ -636,7 +636,7 @@ function seccionTorneosHTML() {
   ].join(" ");
   return `<div class="flex flex-col gap-6">
     ${card("Crear torneo", `<form id="form-torneo"><div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-      ${campo("Nombre", entrada("nombre", "Copa Intercolegiada 2026", "required"))}${campo("Categoría", entrada("categoria", "Sub-17", "required"))}<div></div>
+      ${campo("Nombre", entrada("nombre", "InterOrg", "required"))}${campo("Categoría", entrada("categoria", "Sub-17", "required"))}<div></div>
       ${campo("Fecha de inicio", entrada("fecha_inicio", "", 'type="date" required'))}${campo("Fecha de fin", entrada("fecha_fin", "", 'type="date" required'))}<div></div>
       ${campo("Mín. jugadores por equipo", entrada("min_jugadores", "", 'type="number" min="1" value="11"'))}${campo("Máx. jugadores por equipo", entrada("max_jugadores", "", 'type="number" min="1" value="25"'))}${campo("Mín. equipos para iniciar", entrada("min_equipos", "", 'type="number" min="2" value="2"'))}
       ${campo("Titulares por planilla", entrada("titulares", "", 'type="number" min="1" value="11"'))}${campo("Máx. suplentes por planilla", entrada("max_suplentes", "", 'type="number" min="0" value="7"'))}
