@@ -188,7 +188,7 @@ function renderHeader() {
     <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between gap-4 flex-wrap">
       <div class="flex items-center gap-3">
         <div class="w-10 h-10 rounded-lg bg-emerald-600 flex items-center justify-center text-white font-bold text-sm">CI</div>
-        <div class="leading-tight"><p class="text-white font-semibold text-sm">Copa Intercolegiada 2026</p><p class="text-blue-200/70 text-xs">Cartagena · Torneo Intercolegiado</p></div>
+        <div class="leading-tight"><p class="text-white font-semibold text-sm">InterOrg</p><p class="text-blue-200/70 text-xs">Cartagena · Torneo Intercolegiado</p></div>
       </div>
       <nav class="flex items-center gap-1 overflow-x-auto">
         ${NAV_ITEMS.map((n) => `<button data-nav="${n.id}" class="flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium whitespace-nowrap transition-colors ${state.view === n.id ? "bg-white text-blue-950" : "text-blue-200/80 hover:bg-white/10 hover:text-white"}"><i data-lucide="${n.icon}" class="w-3.5 h-3.5"></i>${n.label}</button>`).join("")}
